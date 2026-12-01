@@ -1,4 +1,4 @@
-# 🌐 Prácticas de Redes y Cisco Packet Tracer
+#  Prácticas de Redes y Cisco Packet Tracer
 
 Este repositorio recopila una serie de laboratorios, topologías y configuraciones de red desarrolladas en **Cisco Packet Tracer**. El objetivo de este portafolio es demostrar conocimientos prácticos en el diseño, implementación, direccionamiento y solución de problemas (*troubleshooting*) en infraestructuras de red.
 
@@ -10,7 +10,7 @@ Este repositorio recopila una serie de laboratorios, topologías y configuracion
 * **Servicios de Red:** Configuración de servidores DHCP, DNS, HTTP/HTTPS, FTP y NAT/PAT.
 * **Seguridad:** Listas de Control de Acceso (ACLs estándar y extendidas) y acceso remoto seguro mediante SSH.
 
-## 📂 Estructura del Repositorio
+##  Estructura del Repositorio
 
 | Archivo / Carpeta | Descripción de la Práctica | Conceptos Clave |
 | :--- | :--- | :--- |
@@ -21,7 +21,7 @@ Este repositorio recopila una serie de laboratorios, topologías y configuracion
 | `Servicios_y_ACL` | Implementación de servicios de red y filtrado de tráfico no autorizado. | DHCP, DNS, NAT, ACLs |
 
 
-## 🚀 Cómo abrir las prácticas
+##  Cómo abrir las prácticas
 
 1. Descarga e instala **Cisco Packet Tracer** (versión 8.0 o superior recomendada) desde [Cisco Networking Academy](https://www.netacad.com/).
 2. Clona este repositorio o descarga el archivo `.pkt` que desees revisar:
