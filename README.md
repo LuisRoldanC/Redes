@@ -2,7 +2,7 @@
 
 Este repositorio recopila una serie de laboratorios, topologías y configuraciones de red desarrolladas en **Cisco Packet Tracer**. El objetivo de este portafolio es demostrar conocimientos prácticos en el diseño, implementación, direccionamiento y solución de problemas (*troubleshooting*) en infraestructuras de red.
 
-## 🛠️ Tecnologías y Protocolos Aplicados
+##  Tecnologías y Protocolos Aplicados
 
 * **Direccionamiento IP:** Subneteo (FLSM / VLSM), IPv4 e IPv6.
 * **Conmutación (Switching):** Configuración básica de switches, VLANs, enlaces troncales (802.1Q), seguridad de puertos (*Port Security*) y Spanning Tree Protocol (STP).
